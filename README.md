@@ -1,7 +1,7 @@
 # Repository for advent of code problems
 
 ## 2026
-- Solved: **4/12** problems
+- Solved: **7/12** problems
 - Language: [Julia](https://julialang.org/)
 
 ## 2025
